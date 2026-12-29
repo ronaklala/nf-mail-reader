@@ -23,8 +23,8 @@ export async function GET(req) {
   const url = new URL(req.url);
   const from = url.searchParams.get("from");
   const subjects = [
-    '"Important: How to update your Netflix Household"',
-    '"Your Netflix temporary access code"',
+    "Important: How to update your Netflix Household",
+    "Your Netflix temporary access code",
   ];
 
   if (!from)
